@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_code">+91</string>
+    <string name="tab_loan">ऋण</string>
+    <string name="tab_bill">बिल</string>
+    <string name="tab_me">मैं</string>
+
+    <string name="splash_skip">%ds छोड़ें</string>
+    <string name="loan_amount">ऋण राशि</string>
+    <string name="audit_approved">लेखा परीक्षा स्वीकृत</string>
+    <string name="exit_tips">कार्यक्रम से बाहर निकलने के लिए फिर से दबाएँ</string>
+
+    <string name="label_number_of_replacements">चुकौती राशि</string>
+    <string name="label_get_money">पैसे प्राप्त करें</string>
+    <string name="label_get_approved">स्वीकृति प्राप्त करें</string>
+    <string name="label_submit_info">जानकारी जमा करें</string>
+    <string name="label_ads">50,000 तक की क्रेडिट सीमा, तत्काल वितरण</string>
+    <string name="label_amount_to_repaid">चुकाने वाली राशि</string>
+    <string name="label_comments">टिप्पणियाँ</string>
+    <string name="label_communication">संचार</string>
+    <string name="label_loan_orders">ऋण आदेश</string>
+    <string name="label_services">सेवाएँ</string>
+    <string name="label_sign_out">साइन आउट करें</string>
+    <string name="label_feedback">प्रतिक्रिया</string>
+    <string name="label_language">भाषा</string>
+    <string name="label_phone_num">संख्या</string>
+    <string name="label_photo_taking">फोटो खींचें</string>
+    <string name="label_photo_album">एल्बम</string>
+    <string name="label_privacy_policy">गोपनीयता नीति</string>
+
+
+    <string name="label_item_amount_loan">ऋण राशि</string>
+    <string name="label_item_application_date">आवेदन की तारीख</string>
+    <string name="label_item_refund_date">चुकौती की तारीख</string>
+    <string name="label_item_commission">कमीशन</string>
+    <string name="label_item_service_fee">सेवा शुल्क</string>
+    <string name="label_item_interests">ब्याज</string>
+    <string name="label_item_loan_day">ऋण दिवस</string>
+
+    <string name="srl_footer_loading">डेटा लोड हो रहा है…</string>
+    <string name="label_item_amount_to_account">जमा राशि</string>
+    <string name="label_date_of_repayment">चुकौती की तारीख</string>
+    <string name="label_message">संदेश</string>
+    <string name="label_feedback_tips">संपर्क जानकारी केवल कर्मचारियों को दिखाई देती है</string>
+
+    <string name="btn_copy">कॉपी</string>
+    <string name="btn_cancel">रद्द करें</string>
+
+    <string name="btn_confirm">पुष्टि करें</string>
+    <string name="btn_repayment">चुकौती</string>
+    <string name="btn_refund">चुकाना</string>
+    <string name="btn_apply">आवेदन करें</string>
+    <string name="btn_login">लॉग इन करें</string>
+    <string name="btn_send">भेजें</string>
+
+    <string name="title_me">मैं</string>
+    <string name="title_my_bill">मेरा बिल</string>
+    <string name="title_billing_confirmation">बिलिंग पुष्टिकरण</string>
+    <string name="title_comments">टिप्पणियाँ</string>
+    <string name="title_receipt">रसीद</string>
+
+
+    <string name="tips_input_code">अपना कोड दर्ज करें</string>
+    <string name="tips_input_feedback">कृपया निम्नलिखित जानकारी दर्ज करें</string>
+    <string name="tips_input_mobile_num">कृपया फोन नंबर दर्ज करें</string>
+    <string name="tips_agree_policy">कृपया \'उपयोगकर्ता सेवा समझौता\' और \'गोपनीयता नीति\' के बक्से चिह्नित करें।</string>
+    <string name="tips_enter_your_contact_details">अपना संपर्क विवरण दर्ज करें</string>
+    <string name="tips_please_enter_phone_number">कृपया फोन नंबर दर्ज करें</string>
+    <string name="tips_get_code">कोड प्राप्त करें</string>
+    <string name="tips_cope_success">कोपी सफलता</string>
+
+    <string name="format_days">%1$sदिन</string>
+    <string name="label_item_amount_repayment">चुकौती राशि</string>
+    <string name="upload_successfully">सफलतापूर्वक अपलोड किया गया</string>
+    <string name="Amount_to_be_repaid">चुकाने वाली राशि</string>
+    <string name="full_repayment">पूर्ण चुकौती</string>
+    <string name="extended_loan">विस्तारित ऋण</string>
+    <string name="repaid_des"><![CDATA[नोट: कृपया सुनिश्चित करें कि आप UTR दर्ज करें और UTR के साथ एक स्क्रीनशॉट अपलोड करें; ऐसा न करने पर भुगतान में विफलता हो सकती है।]]></string>
+    <string name="update">अपडेट करें</string>
+    <string name="utr">यूटीआर:</string>
+    <string name="utr_must_be_12_digits">यूटीआर: (यूटीआर 12 अंकों का होना चाहिए)</string>
+    <string name="repayment_screenshot">चुकौती स्क्रीनशॉट</string>
+    <string name="next_repayment_amount">अगली चुकौती राशि</string>
+    <string name="next_repayment_date">अगली चुकौती तारीख</string>
+    <string name="privacy_policy_context"><![CDATA[उपयोगकर्ता सेवा समझौता<br/><br/>1. समझौते की स्वीकृति<br/><br/>इस एप्लिकेशन का उपयोग करके, आप हमारे उपयोगकर्ता सेवा समझौते के प्रति अपनी सहमति दर्शाते हैं।<br/><br/>2. उपयोग की शर्तें<br/><br/>उपयोगकर्ताओं को इस एप्लिकेशन का उपयोग करते समय \'उपयोग की शर्तें\' में निर्दिष्ट सभी शर्तों और नियमों का पालन करना चाहिए।<br/><br/>3. खाता प्रबंधन<br/><br/>उपयोगकर्ता अपने खातों की सुरक्षा और गोपनीयता बनाए रखने के लिए जिम्मेदार हैं।<br/><br/>4. कानूनी उपयोग<br/><br/>उपयोगकर्ताओं को इस एप्लिकेशन का कानूनी रूप से उपयोग करना चाहिए और किसी भी अवैध या अनधिकृत गतिविधियों में लिप्त होने से मना किया जाता है।<br/><br/>5. नीति में परिवर्तन<br/><br/>हम किसी भी समय सेवा समझौते में संशोधन करने का अधिकार सुरक्षित रखते हैं। उपयोगकर्ताओं को नियमित रूप से नवीनतम संस्करण की समीक्षा करने की सलाह दी जाती है।<br/><br/>गोपनीयता नीति<br/><br/>1. नीति की स्वीकृति<br/><br/>इस एप्लिकेशन का उपयोग करके, आप हमारी गोपनीयता नीति से सहमत होते हैं।<br/><br/>2. सूचना का संग्रहण और उपयोग<br/><br/>हम अपनी सेवाओं को प्रदान करने और सुधारने के लिए आपकी व्यक्तिगत सूचना का संग्रहण और उपयोग करते हैं। इसमें वह जानकारी शामिल है जो आप स्वेच्छा से प्रदान करते हैं और एप्लिकेशन के उपयोग के दौरान स्वचालित रूप से एकत्रित की गई जानकारी।<br/><br/>3. डेटा साझाकरण<br/><br/>हम एप्लिकेशन के संचालन का समर्थन करने के लिए तृतीय-पक्ष सेवा प्रदाताओं के साथ आपकी जानकारी साझा कर सकते हैं। सभी डेटा साझाकरण इस गोपनीयता नीति के प्रावधानों का पालन करेगा।<br/><br/>4. सूचना सुरक्षा<br/><br/>हम आपकी व्यक्तिगत सूचना की सुरक्षा की रक्षा के लिए प्रतिबद्ध हैं ताकि अनधिकृत पहुँच और उपयोग को रोका जा सके।<br/><br/>5. नीति के अपडेट<br/><br/>गोपनीयता नीति को समय-समय पर अपडेट किया जा सकता है। सेवा का निरंतर उपयोग नवीनतम नीति की स्वीकृति माना जाएगा।]]></string>
+    <string name="login_agreement">लॉग इन करना \'उपयोगकर्ता सेवा समझौते\' और \'गोपनीयता नीति\' से सहमति का प्रतीक है</string>
+    <string name="receipt">रसीद</string>
+
+
+</resources>

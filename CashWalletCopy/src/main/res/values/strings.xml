@@ -1,0 +1,100 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name" translatable="false">Cash Wallet</string>
+    <string name="phone_code">+51</string>
+    <string name="splash_skip">%ds Skip</string>
+    <string name="exit_tips">Presione Nuevamente para salir del programa</string>
+    <string name="loan_amount">Cantidad del préstamo</string>
+    <string name="audit_approved">Cantidad del préstamo</string>
+    <string name="srl_footer_loading">Loading…</string>
+
+
+    <string name="tab_loan">Inicio</string>
+    <string name="tab_bill">Factura</string>
+    <string name="tab_me">Yo</string>
+
+
+    <string name="label_number_of_replacements">Cantidad de pago</string>
+    <string name="label_get_money">Obtener dinero</string>
+    <string name="label_get_approved">Ser aprobado</string>
+    <string name="label_submit_info">Enviar datos</string>
+    <string name="label_ads">Up to 50,000 credit limit Immediate Arrival</string>
+    <string name="label_amount_to_repaid">Monto a devolver</string>
+    <string name="label_comments">Comentarios</string>
+    <string name="label_communication">Comunicación</string>
+    <string name="label_loan_orders">Órdenes de préstamo</string>
+    <string name="label_services">Servicios</string>
+    <string name="label_sign_out">Cerrar sesión</string>
+    <string name="label_feedback">Feedbacks &amp; Comentarios</string>
+    <string name="label_language">Idioma</string>
+    <string name="label_phone_num">Número</string>
+    <string name="label_photo_taking">Tomar foto</string>
+    <string name="label_photo_album">álbum</string>
+    <string name="label_privacy_policy">Política de Privacidad</string>
+    <string name="label_item_amount_loan">Cantidad del préstamo</string>
+    <string name="label_item_application_date">Fecha de solicitud</string>
+    <string name="label_item_refund_date">Fecha de pago</string>
+    <string name="label_item_commission">Comisión</string>
+    <string name="label_item_service_fee">Tarifa de servicio</string>
+    <string name="label_item_interests">Interés</string>
+    <string name="label_item_loan_day">Día del préstamo</string>
+    <string name="label_item_amount_to_account">Monto Acreditado</string>
+    <string name="label_date_of_repayment">Fecha de pago</string>
+    <string name="label_message">Mensaje</string>
+    <string name="label_feedback_tips">La información de contacto solo es visible para los empleados</string>
+
+    <string name="tips_input_mobile_num">Por favor, introduzca el número de teléfono</string>
+    <string name="tips_input_code">Introduce tu código</string>
+    <string name="tips_input_feedback">Por favor ingrese la siguiente información</string>
+    <string name="tips_agree_policy">Please tick the \'User Service Agreement\' and \'Privacy Policy\' boxes.</string>
+    <string name="tips_enter_your_contact_details">Introduzca sus datos de contacto</string>
+
+
+    <string name="title_me">Yo</string>
+    <string name="title_my_bill">MyBill</string>
+    <string name="title_billing_confirmation">Confirmación de facturación</string>
+    <string name="title_comments">Comentarios</string>
+    <string name="title_receipt">Recibo</string>
+
+
+    <string name="btn_copy">copiar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_repayment">Pago</string>
+    <string name="btn_refund">Pago</string>
+    <string name="btn_apply">Solicitar</string>
+    <string name="btn_login">INICIAR SESIÓN</string>
+    <string name="tips_please_enter_phone_number">Por favor, introduzca el número de teléfono</string>
+    <string name="tips_get_code">Código</string>
+    <string name="btn_send">Enviar</string>
+
+    <string name="format_days">%1$s días</string>
+    <string name="tips_cope_success">Copia realizada con éxito</string>
+
+    <string name="btn_choose">elegir</string>
+
+    <string name="content_privacy_policy"><![CDATA[Acuerdo de Servicio al Usuario <br/><br/>1.Aceptación del Acuerdo<br/><br/>Al utilizar esta aplicación, usted manifiesta su acuerdo con nuestro Acuerdo de Servicio al Usuario.<br/><br/>2.Términos de Uso<br/><br/>Los usuarios deben adherirse a todas las condiciones y reglas especificadas en los \'Términos de Uso\' al utilizar esta aplicación.<br/><br/>3.Gestión de la Cuenta<br/><br/>Los usuarios son responsables de mantener la seguridad y confidencialidad de sus cuentas.<br/><br/>4.Uso Legal<br/><br/>Los usuarios deben utilizar esta aplicación legalmente y están prohibidos de participar en cualquier actividad ilegal o no autorizada.<br/><br/>5.Cambios en la Política<br/><br/>Nos reservamos el derecho de modificar el acuerdo de servicio en cualquier momento. Se aconseja a los usuarios revisar regularmente la última versión.<br/><br/>Política de Privacidad<br/><br/>1.Aceptación de la Política<br/><br/>Al utilizar esta aplicación, usted acepta nuestra Política de Privacidad.<br/><br/>2.Recolección y Uso de Información<br/><br/>Recolectamos y utilizamos su información personal para proporcionar y mejorar nuestros servicios. Esto incluye información que usted proporciona voluntariamente e información recolectada automáticamente durante el uso de la aplicación.<br/><br/>3.Compartir Datos<br/><br/>Podemos compartir su información con proveedores de servicios de terceros para apoyar la operación de la aplicación. Todo el intercambio de datos se adherirá a las disposiciones de esta Política de Privacidad.<br/><br/>4.Seguridad de la Información<br/><br/>Estamos comprometidos a proteger la seguridad de su información personal para prevenir el acceso y uso no autorizados.<br/><br/>5.Actualizaciones de la Política<br/><br/>La Política de Privacidad puede actualizarse de vez en cuando. El uso continuado del servicio se considerará como aceptación de la política más reciente.]]></string>
+    <string name="easy_loan_n_waiting_for_you_n_at_any_time">Pide dinero prestado ahora y vete satisfecho</string>
+    <string name="text_ad_title2">Llegar sin fondos, salir con dinero</string>
+    <string name="step_1">Paso 1</string>
+    <string name="step_2">Paso 2</string>
+    <string name="step_3">Paso 3</string>
+    <string name="refund_utr_img_warn">Por favor, complete la referencia y suba la captura del recibo.</string>
+    <string name="label_item_amount_repayment">Cantidad de pago</string>
+    <string name="upload_successfully">Carga exitosa</string>
+    <string name="Amount_to_be_repaid">Monto a devolver</string>
+    <string name="full_repayment">Pago total</string>
+    <string name="extended_loan">Extender Préstamo</string>
+    <string name="repaid_des"><![CDATA[Ingresa tu clave de rastreo y sube una captura de pantalla con la clave, de lo contrario, podrías tener problemas con el reembolso. (Si pagas fuera de línea, ingresa el número de referencia y sube la captura con la referencia).]]></string>
+    <string name="update">Actualizar</string>
+    <string name="utr">Reference:</string>
+    <string name="utr_must_be_12_digits">Clave rastreo or Reference</string>
+    <string name="repayment_screenshot">Captura de recibo</string>
+    <string name="next_repayment_amount">Próxima cantidad a pagar</string>
+    <string name="next_repayment_date">Próxima fecha de pago</string>
+    <string name="privacy_policy_context"><![CDATA[Acuerdo de Servicio al Usuario <br/><br/>1.Aceptación del Acuerdo<br/><br/>Al utilizar esta aplicación, usted manifiesta su acuerdo con nuestro Acuerdo de Servicio al Usuario.<br/><br/>2.Términos de Uso<br/><br/>Los usuarios deben adherirse a todas las condiciones y reglas especificadas en los \'Términos de Uso\' al utilizar esta aplicación.<br/><br/>3.Gestión de la Cuenta<br/><br/>Los usuarios son responsables de mantener la seguridad y confidencialidad de sus cuentas.<br/><br/>4.Uso Legal<br/><br/>Los usuarios deben utilizar esta aplicación legalmente y están prohibidos de participar en cualquier actividad ilegal o no autorizada.<br/><br/>5.Cambios en la Política<br/><br/>Nos reservamos el derecho de modificar el acuerdo de servicio en cualquier momento. Se aconseja a los usuarios revisar regularmente la última versión.<br/><br/>Política de Privacidad<br/><br/>1.Aceptación de la Política<br/><br/>Al utilizar esta aplicación, usted acepta nuestra Política de Privacidad.<br/><br/>2.Recolección y Uso de Información<br/><br/>Recolectamos y utilizamos su información personal para proporcionar y mejorar nuestros servicios. Esto incluye información que usted proporciona voluntariamente e información recolectada automáticamente durante el uso de la aplicación.<br/><br/>3.Compartir Datos<br/><br/>Podemos compartir su información con proveedores de servicios de terceros para apoyar la operación de la aplicación. Todo el intercambio de datos se adherirá a las disposiciones de esta Política de Privacidad.<br/><br/>4.Seguridad de la Información<br/><br/>Estamos comprometidos a proteger la seguridad de su información personal para prevenir el acceso y uso no autorizados.<br/><br/>5.Actualizaciones de la Política<br/><br/>La Política de Privacidad puede actualizarse de vez en cuando. El uso continuado del servicio se considerará como aceptación de la política más reciente.]]></string>
+    <string name="login_agreement">Iniciar sesión constituye la aceptación del \'Acuerdo de Servicio al Usuario\' y la \'Política de Privacidad\'</string>
+    <string name="receipt">Recibo</string>
+    <string name="load_repayment_expired_warn">Tu préstamo está vencido. Por favor, regrésalo a tiempo. De no hacerlo, resultará en tasas de interés más altas.</string>
+    <string name="please_enter_your_suggestion">Por favor, introduzca su sugerencia</string>
+
+</resources>

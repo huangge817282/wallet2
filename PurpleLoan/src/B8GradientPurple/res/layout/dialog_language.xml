@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_white_r20"
+    android:orientation="vertical">
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_100"
+        android:layout_marginStart="@dimen/dp_40"
+        android:layout_marginTop="@dimen/dp_40"
+        android:orientation="vertical">
+
+<!--        <RadioButton
+            android:id="@+id/btn_lan1"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_40"
+            android:button="@null"
+            android:checked="true"
+            android:drawableLeft="@drawable/select_language_switch"
+            android:drawablePadding="@dimen/dp_20"
+            android:minWidth="@dimen/dp_160"
+            android:text="@string/english"
+            android:textColor="#242E42"
+            android:textSize="@dimen/sp_17" />
+
+        <RadioButton
+            android:id="@+id/btn_lan2"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginTop="@dimen/dp_20"
+            android:button="@null"
+            android:checked="false"
+            android:drawableLeft="@drawable/select_language_switch"
+            android:drawablePadding="@dimen/dp_20"
+            android:minWidth="@dimen/dp_160"
+            android:text="@string/indin_language"
+            android:textColor="#242E42"
+            android:textSize="@dimen/sp_17" />-->
+
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/dp_40"
+        android:background="#CCCCCC" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_50">
+
+        <View
+            android:id="@+id/v_div"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:background="#CCCCCC"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toStartOf="@+id/v_div"
+            android:gravity="center"
+            android:text="@string/cancel"
+            android:textColor="#686C71"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toEndOf="@+id/v_div"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:text="@string/confirm"
+            android:textColor="@color/textPrimary"
+            android:textSize="@dimen/sp_16"
+            android:visibility="gone" />
+    </RelativeLayout>
+</LinearLayout>

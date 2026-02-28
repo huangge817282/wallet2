@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorPrimary"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/ivBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:paddingHorizontal="18.5dp"
+                android:paddingVertical="10dp"
+                android:src="@mipmap/ic_arrow_back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="-4dp"
+                android:fontFamily="@font/source_hansans_bold"
+                android:text="Privacy Policy"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="37dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+                    android:includeFontPadding="false"
+                    android:text="Privacy Policy"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:includeFontPadding="false"
+                    android:lineSpacingExtra="8dp"
+                    android:text="\tUser Service Agreement\n\n
+
+1. Acceptance of Agreement\n
+By using this application, you signify your agreement to our User Service Agreement.\n
+
+2. Terms of Use\n
+Users must adhere to all conditions and rules specified in the 'Terms of Use' when using this application.\n
+
+3. Account Management\n
+Users are responsible for maintaining the security and confidentiality of their accounts.\n
+
+4. Lawful Use\n
+Users must use this application legally and are prohibited from engaging in any illegal or unauthorized activities.\n
+
+5. Policy Changes\n
+We reserve the right to modify the service agreement at any time. Users are advised to regularly review the latest version.\n\n
+
+
+
+Privacy Policy\n
+
+1. Acceptance of Policy\n
+By using this application, you agree to our Privacy Policy.\n
+
+2. Collection and Use of Information\n
+We collect and use your personal information to provide and improve our services. This includes information you voluntarily provide and information collected automatically during the use of the application.\n
+
+3. Data Sharing\n
+We may share your information with third-party service providers to support the operation of the application. All data sharing will adhere to the provisions of this Privacy Policy.\n
+
+4. Information Security\n
+We are committed to protecting the security of your personal information to prevent unauthorized access and use.\n
+
+5. Policy Updates\n
+The Privacy Policy may be updated from time to time. Continued use of the service will be considered acceptance of the latest policy."
+                    android:textColor="#000000"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

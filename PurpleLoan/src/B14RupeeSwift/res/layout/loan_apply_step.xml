@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_80"
+            android:layout_marginHorizontal="@dimen/dp_20"
+            android:background="@drawable/bg_f4f4f4_r12">
+
+            <ImageView
+                android:id="@+id/iv_pic"
+                android:layout_width="@dimen/dp_92"
+                android:layout_height="@dimen/dp_70"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp_26"
+                android:src="@mipmap/ic_ad_apply_step_1" />
+
+            <TextView
+                android:id="@+id/tv_name_des"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_alignTop="@+id/iv_pic"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic"
+                android:background="@drawable/bg_loan_step_text"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_12"
+                android:text="@string/step_1"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name_des"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="@string/submit_info"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_14" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_6"
+                android:layout_below="@+id/tv_name"
+                android:layout_alignBottom="@+id/iv_pic"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:layout_toEndOf="@+id/iv_pic"
+                android:src="@mipmap/progress_loan_step1" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_80"
+            android:layout_marginHorizontal="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_15"
+            android:background="@drawable/bg_f4f4f4_r12">
+
+            <ImageView
+                android:id="@+id/iv_pic2"
+                android:layout_width="@dimen/dp_92"
+                android:layout_height="@dimen/dp_70"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp_26"
+                android:src="@mipmap/ic_ad_apply_step_2" />
+
+            <TextView
+                android:id="@+id/tv_name_des2"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_alignTop="@+id/iv_pic2"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic2"
+                android:background="@drawable/bg_loan_step_text"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_12"
+                android:text="@string/step_2"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name_des2"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic2"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="@string/get_approved"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_14" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_6"
+                android:layout_below="@+id/tv_name2"
+                android:layout_alignBottom="@+id/iv_pic2"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:layout_toEndOf="@+id/iv_pic2"
+                android:src="@mipmap/progress_loan_step2" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_80"
+            android:layout_marginHorizontal="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_15"
+            android:background="@drawable/bg_f4f4f4_r12">
+
+            <ImageView
+                android:id="@+id/iv_pic3"
+                android:layout_width="@dimen/dp_92"
+                android:layout_height="@dimen/dp_70"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp_26"
+                android:src="@mipmap/ic_ad_apply_step_1" />
+
+            <TextView
+                android:id="@+id/tv_name_des3"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_alignTop="@+id/iv_pic3"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic3"
+                android:background="@drawable/bg_loan_step_text"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_12"
+                android:text="@string/step_3"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name_des3"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_toEndOf="@+id/iv_pic3"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="@string/get_money"
+                android:textColor="#07B9C7"
+                android:textSize="@dimen/sp_14" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_6"
+                android:layout_below="@+id/tv_name3"
+                android:layout_alignBottom="@+id/iv_pic3"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:layout_toEndOf="@+id/iv_pic3"
+                android:src="@mipmap/progress_loan_step3" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

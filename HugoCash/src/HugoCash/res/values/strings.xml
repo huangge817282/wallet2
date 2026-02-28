@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">QuickRupee</string>
+<!--    <string name="app_name">EasyPeso</string>-->
+    <string name="label_item_amount_repaid">Amount to be repaid</string>
+</resources>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.bill.vm.BillConfirmVM" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_loan"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:onClick="@{()->model.finish()}"
+                android:paddingHorizontal="18.5dp"
+                android:paddingVertical="10dp"
+                android:src="@mipmap/ic_arrow_back" />
+
+            <TextView
+                style="@style/TitleTxt"
+                android:textColor="@color/white"
+                android:text="@string/title_billing_confirmation" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_block_r19_top"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="-28dp"
+                android:layout_marginEnd="16dp"
+                android:src="@mipmap/img_block_decoration" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="56dp"
+                        android:text="@string/loan_amount"
+                        android:textColor="@color/textLabelPrimary"
+                        android:textSize="18sp" />
+
+                    <TextView
+                        android:id="@+id/tvAmount"
+                        style="@style/AmountHeadTxt"
+                        tools:text="₹7000.00" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:orientation="horizontal">
+
+                        <Space
+                            android:layout_width="5dp"
+                            android:layout_height="0dp" />
+
+                        <com.lihang.ShadowLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="-8dp"
+                            android:layout_marginEnd="-8dp"
+                            android:layout_marginBottom="-8dp"
+                            android:layout_weight="1"
+                            app:hl_cornerRadius="24dp"
+                            app:hl_shadowColor="#F5ECE4"
+                            app:hl_shadowLimit="8dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical"
+                                android:paddingVertical="11dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/label_item_loan_day"
+                                    android:textColor="@color/textLabel"
+                                    android:textSize="13sp" />
+
+                                <TextView
+                                    android:id="@+id/tvLoanDay"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:fontFamily="@font/ios_semibold"
+                                    android:text="7 Days"
+                                    android:textColor="@color/textContent2"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </com.lihang.ShadowLayout>
+
+                        <Space
+                            android:layout_width="8dp"
+                            android:layout_height="0dp" />
+
+                        <com.lihang.ShadowLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="-8dp"
+                            android:layout_marginTop="-8dp"
+                            android:layout_marginBottom="-8dp"
+                            android:layout_weight="1"
+                            app:hl_cornerRadius="24dp"
+                            app:hl_shadowColor="#F5ECE4"
+                            app:hl_shadowLimit="8dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical"
+                                android:paddingVertical="11dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:ellipsize="none"
+                                    android:singleLine="true"
+                                    android:text="@string/label_number_of_replacements"
+                                    android:textColor="@color/textLabel"
+                                    android:textSize="13sp" />
+
+                                <TextView
+                                    android:id="@+id/tvReplacement"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:fontFamily="@font/ios_semibold"
+                                    android:text="7140.00"
+                                    android:textColor="@color/textContent2"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </com.lihang.ShadowLayout>
+
+                        <Space
+                            android:layout_width="5dp"
+                            android:layout_height="0dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <com.lihang.ShadowLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="3dp"
+                    android:layout_marginTop="12dp"
+                    app:hl_cornerRadius="14dp"
+                    app:hl_shadowColor="#F5ECE4"
+                    app:hl_shadowLimit="8dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:paddingVertical="15dp">
+
+                        <include
+                            android:id="@+id/itemAmount"
+                            layout="@layout/element_bill_detail" />
+
+                        <include
+                            android:id="@+id/itemAmount2Account"
+                            layout="@layout/element_bill_detail" />
+
+                        <include
+                            android:id="@+id/itemDay"
+                            layout="@layout/element_bill_detail" />
+
+                        <include
+                            android:id="@+id/itemDateRefund"
+                            layout="@layout/element_bill_detail" />
+                    </LinearLayout>
+                </com.lihang.ShadowLayout>
+            </LinearLayout>
+        </RelativeLayout>
+
+    </LinearLayout>
+</layout>

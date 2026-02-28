@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application
+        android:name=".app.Application"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_logo"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App"
+        tools:replace="android:theme">
+
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.home.activity.HomeActivity" />
+
+        <activity android:name=".ui.auth.activity.AuthActivity" />
+        <activity android:name=".ui.auth.activity.PolicyActivity" />
+        <activity android:name=".ui.me.activity.FeedBackActivity" />
+        <activity android:name=".ui.me.activity.ContactActivity" />
+        <activity android:name=".ui.bill.ac.BillConfirmActivity" />
+        <activity android:name=".ui.bill.ac.BillListActivity" />
+        <activity android:name=".ui.refund.RefundActivity" />
+        <activity android:name=".ui.refund.PayDetailActivity"/>
+        <activity android:name=".ui.refund.PayActivity"/>
+        <activity android:name=".ui.refund.DelayRefundActivity" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider;${applicationId}.im.crisp.client.uploadfileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true"
+            tools:replace="android:authorities">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"
+                tools:replace="android:resource"/>
+        </provider>
+
+                <meta-data
+                    android:name="design_width_in_dp"
+                    android:value="375" />
+                <meta-data
+                    android:name="design_height_in_dp"
+                    android:value="750" />
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.4" />
+
+    </application>
+</manifest>

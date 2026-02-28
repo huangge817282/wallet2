@@ -1,0 +1,104 @@
+import java.text.SimpleDateFormat
+
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'kotlin-kapt'
+    id 'com.didi.drouter'
+}
+
+android {
+    compileSdkVersion 34
+    buildToolsVersion "34.0.0"
+
+    defaultConfig {
+        applicationId "com.project.hugocash"
+        minSdkVersion 23
+        targetSdkVersion 34
+        versionCode 101
+        versionName "1.0.1"
+        flavorDimensions "skin"
+
+        multiDexEnabled true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField "String", "DOMAIN", '\"https://m.mxgeb8.top/\"'
+//        buildConfigField "String", "DOMAIN", '\"http://loan1.xjd123.top/\"'//测试
+    }
+
+    signingConfigs {
+        config {
+            keyAlias 'HugoCash'
+            keyPassword 'hc20221210'
+            storeFile file('../HugoCash/signature.jks')
+            storePassword 'hc20221210'
+        }
+    }
+
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+    }
+
+    productFlavors {
+        HugoCash {
+            applicationId "ddgg.fgfg.pfdaml"
+            buildConfigField "String", "DOMAIN", '\"https://m.ydtest.xyz/\"'
+        }
+        GoldRupee {
+            applicationId "com.project.goldrupee0123"
+            buildConfigField "String", "DOMAIN", '\"https://m.ydtest.xyz/\"'
+        }
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        dataBinding = true
+    }
+    namespace 'com.project.hugocash'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    android.applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            outputFileName = "${variant.productFlavors[0].name}-${variant.buildType.name}-v${defaultConfig.versionCode}-${new SimpleDateFormat("yyyyMMddHHmm").format(System.currentTimeMillis())}.apk"
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: [])
+
+    api project(":base")
+
+    implementation 'io.github.scwang90:refresh-layout-kernel:2.0.5'
+    implementation 'io.github.scwang90:refresh-header-classics:2.0.5'
+    implementation 'io.github.scwang90:refresh-footer-classics:2.0.5'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'com.github.CymChad:BaseRecyclerViewAdapterHelper:3.0.4'
+    implementation 'com.github.getActivity:XToast:8.5'
+    implementation 'com.github.lihangleo2:ShadowLayout:3.0.1'
+}

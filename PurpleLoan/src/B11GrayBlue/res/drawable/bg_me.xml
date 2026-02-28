@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="#FFF8F8F8"
+                android:startColor="@color/white" />
+        </shape>
+    </item>
+    <!--    <item-->
+    <!--        android:height="191.5dp"-->
+    <!--        android:drawable="@drawable/bg_detail_head_r50" />-->
+</layer-list>

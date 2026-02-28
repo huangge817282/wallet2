@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.home.vm.HomeVM" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="-43dp"
+            android:layout_weight="1" />
+
+
+        <LinearLayout
+            android:id="@+id/latTab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-65dp"
+            android:background="@mipmap/bg_tab1"
+            android:clipToPadding="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp">
+
+            <LinearLayout
+                android:id="@+id/tabLoan"
+                style="@style/ItemTab">
+
+                <ImageView
+                    style="@style/ItemTabImg"
+                    android:src="@drawable/tab_loan" />
+
+                <TextView
+                    style="@style/ItemTabTxt"
+                    android:text="@string/tab_loan" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:id="@+id/tabBill"
+                style="@style/ItemTab">
+
+                <ImageView
+                    style="@style/ItemTabImg"
+                    android:src="@drawable/tab_bill" />
+
+                <TextView
+                    style="@style/ItemTabTxt"
+                    android:text="@string/tab_bill" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:id="@+id/tabMe"
+                style="@style/ItemTab">
+
+                <ImageView
+                    style="@style/ItemTabImg"
+                    android:src="@drawable/tab_me" />
+
+                <TextView
+                    style="@style/ItemTabTxt"
+                    android:text="@string/tab_me" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</layout>

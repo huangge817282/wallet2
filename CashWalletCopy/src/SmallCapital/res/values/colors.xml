@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#FF473AEB</color>
+    <color name="arrowColor">#FF27168A</color>
+    <color name="colorPrimaryLight">#FF8C75F9</color>
+    <color name="textPrimary">#FF2A2A2A</color>
+    <color name="textLabel">#FF8E8E8E</color>
+    <color name="textWarning">#FFD91E1E</color>
+    <color name="colorPrimaryDeep">@color/colorPrimary</color>
+    <color name="textTabSel">@color/colorPrimary</color>
+    <color name="textTab">#FF848E9C</color>
+    <color name="color_divider">#14000000</color>
+</resources>

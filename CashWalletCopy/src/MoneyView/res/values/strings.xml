@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CreditoFlash</string>
+
+    <string name="label_ads_steps">Obtén un préstamo en solo tres pasos</string>
+<!--    <string name="label_ads_steps">Get a loan in just three steps</string>-->
+
+
+</resources>

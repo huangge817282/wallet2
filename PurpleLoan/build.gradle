@@ -1,0 +1,150 @@
+import java.text.SimpleDateFormat
+
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'kotlin-kapt'
+    id 'com.didi.drouter'
+//    id 'com.google.firebase.crashlytics'
+//    id 'com.google.gms.google-services'
+}
+
+android {
+    compileSdkVersion parent.ext.compileSdkVersion
+    buildToolsVersion parent.ext.buildToolVersion
+
+    defaultConfig {
+        applicationId "com.project.purplewella"
+        minSdkVersion parent.ext.minSdkVersion
+        targetSdkVersion parent.ext.targetSdkVersion
+        versionCode 108
+        versionName "1.0.8"
+        flavorDimensions "skin"
+
+        multiDexEnabled true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField "String", "DOMAIN", '\"https://m.mxgeb8.top/\"'
+    }
+
+    signingConfigs {
+        config {
+            keyAlias 'purple'
+            keyPassword 'purplewallet123456'
+            storeFile file('../PurpleLoan/purplewallet.jks')
+            storePassword 'purplewallet123456'
+        }
+    }
+
+
+    buildTypes {
+        debug {
+//            buildConfigField "String", "DOMAIN", '\"https://m.pija.top/\"'
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+        release {
+//            buildConfigField "String", "DOMAIN", '\"https://m.dkjfnc.top/\"'
+            minifyEnabled true
+            shrinkResources true
+
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+    }
+
+    productFlavors {
+        B8GradientPurple {
+            applicationId "com.project8.purplewella"
+            buildConfigField "String", "DOMAIN", '\"https://m.sgefaseggkgfsjdfaasfa23472.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+234\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"7598bf86-9ebb-46bc-8c61-be8929bbf93d\"'
+        }
+
+        B9CyanBlue {
+            applicationId "com.gfasdfhtd.gwvfsfv"
+            buildConfigField "String", "DOMAIN", '\"https://m-3-55c.arpevpdrrv.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+52\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"5d59efbb-e153-47d5-baff-01ca3faa596b\"'
+        }
+
+        B11GrayBlue {//灰蓝
+            applicationId "com.fdafd.hgvcfdgf"
+            buildConfigField "String", "DOMAIN", '\"https://m-4-c1d.upwymtfdxm.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+91\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"5d59efbb-e153-47d5-baff-01ca3faa596b\"'
+        }
+
+
+        B12LoanPlus {//橙灰
+            applicationId "com.gfdssg.ngfdfsgh"
+            buildConfigField "String", "DOMAIN", '\"https://m-3-55c.arpevpdrrv.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+52\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"5d59efbb-e153-47d5-baff-01ca3faa596b\"'
+        }
+
+        B13QuickPaisa {//红
+            applicationId "com.bvbs.gfhjdfgh"
+            buildConfigField "String", "DOMAIN", '\"https://m.xianjindaijiedaixitong.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+57\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"5d59efbb-e153-47d5-baff-01ca3faa596b\"'
+        }
+//
+        B14RupeeSwift {//蓝湖绿
+            applicationId "com.fgsdfsv.bvvxbvx"
+            buildConfigField "String", "DOMAIN", '\"https://m.xianjindaijiedaixitong.top/\"'
+            buildConfigField "String", "PHONECODE", '\"+57\"'
+            buildConfigField "String", "CRISPWEBSITEID", '\"5d59efbb-e153-47d5-baff-01ca3faa596b\"'
+        }
+
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        dataBinding = true
+    }
+    namespace 'com.project.purplewella'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    android.applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            outputFileName = "${variant.productFlavors[0].name}-${variant.buildType.name}-v${defaultConfig.versionCode}-${new SimpleDateFormat("yyyyMMddHHmm").format(System.currentTimeMillis())}.apk"
+        }
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: [])
+
+    api project(":base")
+
+    implementation 'io.github.scwang90:refresh-layout-kernel:2.0.5'
+    implementation 'io.github.scwang90:refresh-header-classics:2.0.5'
+    implementation 'io.github.scwang90:refresh-footer-classics:2.0.5'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'com.github.CymChad:BaseRecyclerViewAdapterHelper:3.0.4'
+    implementation 'com.github.getActivity:XToast:8.5'
+    implementation 'com.github.lihangleo2:ShadowLayout:3.0.1'
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+}

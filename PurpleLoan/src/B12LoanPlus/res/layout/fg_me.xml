@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.purplewella.ui.home.vm.HomeVM" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_loan">
+
+                <RelativeLayout
+                    android:layout_width="@dimen/dp_280"
+                    android:layout_height="@dimen/dp_170"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_50">
+
+                    <RelativeLayout
+                        android:id="@+id/layHead"
+                        android:layout_width="@dimen/dp_280"
+                        android:layout_height="@dimen/dp_145"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/dp_25"
+                        android:background="@drawable/bg_white_r12"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvAccount"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="@dimen/dp_20"
+                            android:fontFamily="sans-serif-black"
+                            android:gravity="center_horizontal"
+                            android:textColor="@color/textPrimary"
+                            android:textSize="@dimen/sp_24"
+                            tools:text="222222222" />
+
+                    </RelativeLayout>
+
+                    <ImageView
+                        android:id="@+id/ivAvatar"
+                        android:layout_width="@dimen/dp_90"
+                        android:layout_height="@dimen/dp_90"
+                        android:layout_centerHorizontal="true"
+                        android:src="@mipmap/ic_logo" />
+
+                </RelativeLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_50"
+                    android:orientation="vertical">
+
+                    <!--loan Orders-->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_110"
+                        android:layout_marginTop="@dimen/dp_20"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/layOrders"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/ivOrder"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_orders" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivOrder"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/loan_orders"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                        <View
+                            android:layout_width="@dimen/dp_1"
+                            android:layout_height="match_parent"
+                            android:background="#E7E9F8" />
+
+                        <RelativeLayout
+                            android:id="@+id/layService"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/ivService"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_services" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivService"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/services"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_1"
+                        android:layout_marginHorizontal="@dimen/dp_20"
+                        android:background="#E7E9F8" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_110"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/layFeedback"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/ivFeedback"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_feedback" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivFeedback"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/feedback"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                        <View
+                            android:layout_width="@dimen/dp_1"
+                            android:layout_height="match_parent"
+                            android:background="#E7E9F8" />
+
+                        <RelativeLayout
+                            android:id="@+id/layLanguage"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/ivLanguage"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_language" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivLanguage"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/language"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_1"
+                        android:layout_marginHorizontal="@dimen/dp_20"
+                        android:background="#E7E9F8" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_110"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/layLogout"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:onClick="@{(v)->model.signOut(v)}">
+
+                            <ImageView
+                                android:id="@+id/ivLogout"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_sign_out" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivLogout"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/sign_out"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                        <View
+                            android:layout_width="@dimen/dp_1"
+                            android:layout_height="match_parent"
+                            android:background="#E7E9F8" />
+
+                        <RelativeLayout
+                            android:id="@+id/layNull"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:visibility="invisible">
+
+                            <ImageView
+                                android:id="@+id/ivNull"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:src="@mipmap/ic_me_language" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/ivNull"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:gravity="center_horizontal"
+                                android:text="@string/language"
+                                android:textColor="#212C67" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </RelativeLayout>
+</layout>

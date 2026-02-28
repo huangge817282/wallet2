@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/transparent" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center_horizontal"
+        android:height="297dp"
+        android:width="297dp"
+        android:drawable="@mipmap/bg_block"/>
+</layer-list>

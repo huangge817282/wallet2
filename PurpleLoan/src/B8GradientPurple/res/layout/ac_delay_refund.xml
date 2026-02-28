@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.purplewella.ui.refund.vm.RefundVM" />
+
+    </data>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_loan">
+
+            <RelativeLayout
+                android:id="@+id/layContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/rl_title_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_48"
+                    >
+
+                    <ImageView
+                        style="@style/TitleBack"
+                        android:onClick="@{()->model.finish()}" />
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/dp_3">
+
+                    <!-- repayment 状态-->
+                    <com.lihang.ShadowLayout
+                        android:id="@+id/layApplied"
+                        style="@style/ShadowBlock"
+                        android:layout_marginTop="@dimen/dp_67">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_block"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical">
+
+                            <!--<ImageView
+                                android:id="@+id/ivRepayment"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="27dp"
+                                android:src="@mipmap/ic_loan_repayment" />
+
+                            <TextView
+                                android:id="@+id/tvRepaymentLabel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:text="Repayment amount(₹)"
+                                android:textColor="@color/textContent"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />-->
+
+                            <TextView
+                                android:id="@+id/tvTit"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_horizontal"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:text="@string/Amount_to_be_repaid"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="@dimen/sp_16"
+                                android:textStyle="bold" />
+                            <TextView
+                                android:id="@+id/tvRepayAmount"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:background="@mipmap/bg_amount"
+                                android:fontFamily="@font/din_bold"
+                                android:gravity="center"
+                                tools:text="5,000,000"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="@dimen/sp_56" />
+
+                            <TextView
+                                android:id="@+id/tvRepayment"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_40"
+                                android:layout_marginTop="@dimen/dp_32"
+                                android:background="@drawable/bg_btn"
+                                android:gravity="center"
+                                android:text="@string/full_repayment"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/sp_18"
+                                android:textStyle="bold"
+                                android:visibility="gone" />
+
+                            <TextView
+                                android:id="@+id/tvExtendLoan"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_40"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:background="@drawable/bg_btn_stroke"
+                                android:gravity="center"
+                                android:text="@string/extended_loan"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="@dimen/sp_18"
+                                android:textStyle="bold" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_70"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:background="@drawable/bg_fbf7fd_r10_solid">
+
+                                <View
+                                    android:id="@+id/v_div"
+                                    android:layout_width="1dp"
+                                    android:layout_height="@dimen/dp_40"
+                                    android:layout_centerInParent="true"
+                                    android:background="#2F27347D" />
+
+                                <include
+                                    android:id="@+id/itemAmount"
+                                    layout="@layout/element_text_v"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginTop="@dimen/dp_22"
+                                    android:layout_toStartOf="@+id/v_div" />
+
+                                <include
+                                    android:id="@+id/itemRepaymentDate"
+                                    layout="@layout/element_text_v"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginTop="@dimen/dp_22"
+                                    android:layout_toEndOf="@+id/v_div" />
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rlNextRepayment"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_70"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:background="@drawable/bg_fbf7fd_r10_solid">
+
+                                <View
+                                    android:id="@+id/v_div2"
+                                    android:layout_width="1dp"
+                                    android:layout_height="@dimen/dp_40"
+                                    android:layout_centerInParent="true"
+                                    android:background="#2F27347D" />
+
+                                <include
+                                    android:id="@+id/itemNextRepayment"
+                                    layout="@layout/element_text_v"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginTop="@dimen/dp_22"
+                                    android:layout_toStartOf="@+id/v_div2" />
+
+                                <include
+                                    android:id="@+id/itemNextRepaymentDate"
+                                    layout="@layout/element_text_v"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginTop="@dimen/dp_22"
+                                    android:layout_toEndOf="@+id/v_div2" />
+
+                            </RelativeLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/dp_10"
+                                android:fontFamily="sans-serif"
+                                android:lineSpacingMultiplier="1.3"
+                                android:text="@string/repaid_des"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="@dimen/sp_13" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_48"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:background="@drawable/shape_ad_bg">
+
+                                <TextView
+                                    android:id="@+id/tv_update"
+                                    android:layout_width="@dimen/dp_80"
+                                    android:layout_height="match_parent"
+                                    android:layout_alignParentEnd="true"
+                                    android:background="@drawable/bg_purple_r10_right"
+                                    android:fontFamily="sans-serif"
+                                    android:gravity="center"
+                                    android:text="@string/update"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/tv_utr"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="@dimen/dp_25"
+                                    android:layout_marginStart="10dp"
+                                    android:fontFamily="sans-serif"
+                                    android:gravity="center_vertical"
+                                    android:text="@string/utr"
+                                    android:textColor="#030303"
+                                    android:textSize="@dimen/sp_16" />
+
+                                <EditText
+                                    android:id="@+id/et_utr"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/dp_25"
+                                    android:layout_marginStart="@dimen/dp_10"
+                                    android:layout_below="@+id/tv_utr"
+                                    android:background="@null"
+                                    android:inputType="number|text"
+                                    android:hint="@string/utr_must_be_12_digits"
+                                    android:textSize="@dimen/sp_16" />
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/dp_20"
+                                android:background="@drawable/shape_ad_bg">
+
+                                <TextView
+                                    android:id="@+id/tvScreenshot"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="@dimen/dp_40"
+                                    android:layout_marginStart="@dimen/dp_15"
+                                    android:fontFamily="sans-serif"
+                                    android:gravity="center_vertical"
+                                    android:text="@string/repayment_screenshot"
+                                    android:textColor="#030303"
+                                    android:textSize="@dimen/sp_16" />
+
+                                <ImageView
+                                    android:id="@+id/ivUpload"
+                                    android:layout_width="@dimen/dp_95"
+                                    android:layout_height="@dimen/dp_95"
+                                    android:layout_below="@+id/tvScreenshot"
+                                    android:layout_marginStart="@dimen/dp_15"
+                                    android:layout_marginTop="@dimen/dp_20"
+                                    android:background="@drawable/bg_rec_stroke"
+                                    android:scaleType="center"
+                                    android:src="@mipmap/upload_img_add" />
+
+                                <ImageView
+                                    android:id="@+id/ivUpload2"
+                                    android:layout_width="@dimen/dp_95"
+                                    android:layout_height="@dimen/dp_95"
+                                    android:layout_alignBottom="@+id/ivUpload"
+                                    android:layout_marginStart="@dimen/dp_10"
+                                    android:layout_toEndOf="@+id/ivUpload"
+                                    android:background="@drawable/bg_rec_stroke"
+                                    android:scaleType="center"
+                                    android:src="@mipmap/upload_img_add"
+                                    android:visibility="invisible" />
+
+                                <ImageView
+                                    android:id="@+id/ivUpload3"
+                                    android:layout_width="@dimen/dp_95"
+                                    android:layout_height="@dimen/dp_95"
+                                    android:layout_alignBottom="@+id/ivUpload2"
+                                    android:layout_marginStart="@dimen/dp_10"
+                                    android:layout_toEndOf="@+id/ivUpload2"
+                                    android:background="@drawable/bg_rec_stroke"
+                                    android:scaleType="center"
+                                    android:src="@mipmap/upload_img_add"
+                                    android:visibility="invisible" />
+
+                                <View
+                                    android:id="@+id/v_div4"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="1dp"
+                                    android:layout_below="@+id/ivUpload"
+                                    android:layout_marginHorizontal="@dimen/dp_15"
+                                    android:layout_marginTop="@dimen/dp_10"
+                                    android:background="#1A000000" />
+
+                                <TextView
+                                    android:id="@+id/btnUpdate"
+                                    android:layout_width="@dimen/dp_100"
+                                    android:layout_height="@dimen/dp_40"
+                                    android:layout_below="@+id/ivUpload"
+                                    android:layout_marginHorizontal="@dimen/dp_15"
+                                    android:layout_marginTop="@dimen/dp_20"
+                                    android:layout_marginBottom="@dimen/dp_20"
+                                    android:background="@drawable/bg_btn"
+                                    android:layout_alignParentEnd="true"
+                                    android:gravity="center"
+                                    android:text="@string/update"
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/sp_18"
+                                    android:textStyle="bold" />
+                                <TextView
+                                    android:id="@+id/btnCancel"
+                                    android:layout_width="@dimen/dp_100"
+                                    android:layout_height="@dimen/dp_40"
+                                    android:layout_below="@+id/ivUpload"
+                                    android:layout_marginTop="@dimen/dp_20"
+                                    android:layout_marginBottom="@dimen/dp_20"
+                                    android:background="@drawable/bg_dadada_r10"
+                                    android:layout_toStartOf="@+id/btnUpdate"
+                                    android:gravity="center"
+                                    android:text="@string/cancel"
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/sp_18"
+                                    android:textStyle="bold" />
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+                    </com.lihang.ShadowLayout>
+
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="@dimen/dp_48"
+                    android:layout_marginEnd="@dimen/dp_30"
+                    android:src="@mipmap/ic_loan_decoration" />
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</layout>

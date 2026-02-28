@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimaryLight">#58B365</color>
+    <color name="colorPrimary">#57B364</color>
+    <color name="colorBg">#F5F5F5</color>
+
+    <color name="textPrimary">#58B465</color>
+    <color name="textContent">#333333</color>
+    <color name="textLabel">#999999</color>
+    <color name="textWarning">#E2695A</color>
+    <color name="color_divider">#EAEAEA</color>
+</resources>

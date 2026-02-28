@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorBg">#F5F5F5</color>
+
+    <color name="textContent">#4E5053</color>
+    <color name="textLabel">#999999</color>
+    <color name="textWarning">#E2695A</color>
+    <color name="color_divider">#EAEAEA</color>
+    <color name="color_bg_policy">#FBF7FD</color>
+    <color name="textValue">@color/textLabel</color>
+    <color name="textKey">@color/textContent</color>
+    <color name="color_3f3f3f">#3F3F3F</color>
+    <color name="color_login_warn_gray">#979797</color>
+</resources>

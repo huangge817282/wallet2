@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="14dp"
+    android:layout_marginVertical="10dp"
+    android:background="@drawable/bg_white_r20"
+    android:orientation="vertical"
+    android:paddingVertical="15dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="7.5dp"
+            android:src="@mipmap/ic_logo_green" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15.5dp"
+            android:fontFamily="@font/bm_dohyeon"
+            android:text="@string/app_name"
+            android:textColor="@color/black"
+            android:textSize="14sp" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvRefund"
+            android:layout_width="76dp"
+            android:layout_height="36dp"
+            android:background="@drawable/btn_primary_deep_r25"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/btn_refund"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginHorizontal="13dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="10dp"
+        android:background="#4DFFFFFF" />
+
+    <include
+        android:id="@+id/itemAmountLoan"
+        layout="@layout/element_bill_list_black"
+        />
+
+    <include
+        android:id="@+id/itemDay"
+        layout="@layout/element_bill_list_black" />
+
+    <include
+        android:id="@+id/itemAmountRefund"
+        layout="@layout/element_bill_list_black" />
+
+    <include
+        android:id="@+id/itemDateRefund"
+        layout="@layout/element_bill_list_black" />
+
+</LinearLayout>

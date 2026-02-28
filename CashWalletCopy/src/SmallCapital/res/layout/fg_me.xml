@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.home.vm.HomeVM" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_loan"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/TitleTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/title_me" />
+
+        <!--        <View-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="0.5dp"-->
+        <!--            android:background="#E0E0E0" />-->
+
+        <!--        <androidx.core.widget.NestedScrollView-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="0dp"-->
+        <!--            android:layout_weight="1">-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/layHead"
+                android:layout_width="match_parent"
+                android:layout_height="104.5dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="18dp">
+
+
+                <ImageView
+                    android:id="@+id/ivAvatar"
+                    android:layout_width="65dp"
+                    android:layout_height="65dp"
+                    android:layout_centerHorizontal="true"
+                    android:src="@mipmap/ic_logo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/ivAvatar"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="20dp"
+                    android:fontFamily="@font/bm_dohyeon"
+                    android:text="@{model.userName}"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    tools:text="738****9160" />
+
+            </RelativeLayout>
+
+            <com.lihang.ShadowLayout
+                style="@style/ShadowBlock">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_block_layer"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/layOrders"
+                        style="@style/ItemMe">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_me_orders" />
+
+                        <TextView
+                            style="@style/ItemMeTxt"
+                            android:text="@string/label_loan_orders" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layService"
+                        style="@style/ItemMe">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_me_services" />
+
+                        <TextView
+                            style="@style/ItemMeTxt"
+                            android:text="@string/label_services" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/ItemMe"
+                        android:onClick="@{(v)->model.signOut(v)}">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_me_sign_out" />
+
+                        <TextView
+                            style="@style/ItemMeTxt"
+                            android:text="@string/label_sign_out" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layFeedback"
+                        style="@style/ItemMe">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_me_feedback" />
+
+                        <TextView
+                            style="@style/ItemMeTxt"
+                            android:text="@string/label_feedback" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.lihang.ShadowLayout>
+        </LinearLayout>
+
+
+        <!--        </androidx.core.widget.NestedScrollView>-->
+    </LinearLayout>
+</layout>

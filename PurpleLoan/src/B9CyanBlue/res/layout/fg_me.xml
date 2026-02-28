@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.purplewella.ui.home.vm.HomeVM" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_loan">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/layHead"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_50"
+                    android:layout_marginTop="@dimen/dp_63"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/ivAvatar"
+                        android:layout_width="@dimen/dp_64"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:src="@mipmap/ic_name_logo" />
+
+                    <TextView
+                        android:id="@+id/tvAccount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:fontFamily="sans-serif-black"
+                        tools:text="1324569870"
+                        android:gravity="center"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_32" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:orientation="vertical">
+
+                    <!--loan Orders-->
+                    <LinearLayout
+                        android:id="@+id/layOrders"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:background="@drawable/bg_white_r12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="18.5dp"
+                        android:paddingEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:src="@mipmap/ic_me_orders" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="21.5dp"
+                            android:layout_weight="1"
+                            android:text="@string/loan_orders"
+                            android:textColor="#4F4F4F"
+                            android:textSize="@dimen/sp_14" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <!--layService-->
+                    <LinearLayout
+                        android:id="@+id/layService"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:background="@drawable/bg_white_r12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="18.5dp"
+                        android:paddingEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:src="@mipmap/ic_me_services" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="21.5dp"
+                            android:layout_weight="1"
+                            android:text="@string/services"
+                            android:textColor="#4F4F4F"
+                            android:textSize="@dimen/sp_14" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <!--layFeedback-->
+                    <LinearLayout
+                        android:id="@+id/layFeedback"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:background="@drawable/bg_white_r12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="18.5dp"
+                        android:paddingEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:src="@mipmap/ic_me_feedback" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="21.5dp"
+                            android:layout_weight="1"
+                            android:text="@string/feedback"
+                            android:textColor="#4F4F4F"
+                            android:textSize="@dimen/sp_14" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <!--language-->
+                    <LinearLayout
+                        android:id="@+id/layLanguage"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:background="@drawable/bg_white_r12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="18.5dp"
+                        android:paddingEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:src="@mipmap/ic_me_language" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="21.5dp"
+                            android:layout_weight="1"
+                            android:text="@string/language"
+                            android:textColor="#4F4F4F"
+                            android:textSize="@dimen/sp_14" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                    <!--sign out-->
+                    <LinearLayout
+                        android:id="@+id/layLogout"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:background="@drawable/bg_white_r12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:onClick="@{(v)->model.signOut(v)}"
+                        android:paddingStart="18.5dp"
+                        android:paddingEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:src="@mipmap/ic_me_sign_out" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="21.5dp"
+                            android:layout_weight="1"
+                            android:text="@string/sign_out"
+                            android:textColor="#4F4F4F"
+                            android:textSize="@dimen/sp_14" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_arrow_right" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </RelativeLayout>
+</layout>

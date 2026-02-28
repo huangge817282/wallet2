@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_gradient"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/ivBack"
+                style="@style/TitleBack" />
+
+            <TextView
+                style="@style/TitleTxt"
+                android:text="@string/label_privacy_policy"
+                android:textColor="@color/textPrimary" />
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <com.lihang.ShadowLayout
+                style="@style/ShadowBlock"
+                android:layout_marginTop="-30dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingMultiplier="1.11"
+                        android:text="1. Your Consent to this Privacy Policy"
+                        android:textColor="#FF434343"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_primary_light_r14"
+                        android:paddingHorizontal="13dp"
+                        android:paddingVertical="11dp"
+                        android:text="1.1 When You use,access or interact with our Apps You agree to our Privacy Policywhich describes ho wwe collectshare and use information. about you. Except as provided hereincapitalized terms in this Privacy Policy have the meanings as defined in the Terms of Use accessiblehere"
+                        android:textColor="#FF434343"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_primary_light_r14"
+                        android:paddingHorizontal="13dp"
+                        android:paddingVertical="11dp"
+                        android:text="1.2 Your consent is the legal basis for us to collect, usestore and process Your PersonalInformation.If You do not agree with our Privacy Policy and regulat ions,please do not accept this Privacy PolicyandY ou should take extra time to consider carefully befor e using your App we.By accessing or using the App You agree to this Privacy PolicyThis Privacy Policy may be revised from time to time.Your continued u se of this App after we have made the changes will be deemed Your acceptance of those changes.Ther efore,please check the Privacy Policy periodically fo r it to be updated in a timely manner."
+                        android:textColor="#FF434343"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvContent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_primary_light_r14"
+                        android:paddingHorizontal="13dp"
+                        android:paddingVertical="11dp"
+                        android:textColor="#FF434343"
+                        android:textSize="15sp" />
+                </LinearLayout>
+            </com.lihang.ShadowLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

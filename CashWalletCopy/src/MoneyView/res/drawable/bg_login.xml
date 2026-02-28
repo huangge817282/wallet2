@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap
+            android:gravity="top"
+            android:src="@mipmap/bg_login"
+            android:tileModeX="clamp" />
+    </item>
+
+    <item
+        android:drawable="@color/white"
+        android:top="220dp" />
+
+</layer-list>

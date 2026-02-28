@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.auth.vm.AuthVM" />
+    </data>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_login">
+
+        <LinearLayout
+            android:id="@+id/layContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="86dp"
+                android:layout_height="86dp"
+                android:layout_marginTop="75dp"
+                android:src="@mipmap/ic_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/bm_dohyeon"
+                android:text="@string/app_name"
+                android:textColor="@color/textPrimary"
+                android:textSize="20sp" />
+
+            <com.lihang.ShadowLayout
+                style="@style/ShadowBlock"
+                android:layout_marginTop="64dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="24dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-64dp"
+                        android:src="@mipmap/ic_loan_decorate" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:layout_marginTop="33dp"
+                        android:background="@drawable/bg_input_block"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="14dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+91"
+                            android:textColor="@color/textPrimary"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:gravity="center_vertical"
+                            android:hint="@string/tips_please_enter_phone_number"
+                            android:inputType="phone"
+                            android:singleLine="true"
+                            android:text="@={model.phone}"
+                            android:textColor="@color/textContent"
+                            android:textColorHint="@color/textHint"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/bg_input_block"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:layout_width="0dp"
+                            android:layout_height="60dp"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:hint="@string/tips_get_code"
+                            android:paddingHorizontal="14dp"
+                            android:text="@={model.code}"
+                            android:textColor="@color/textContent"
+                            android:textColorHint="@color/textHint"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginVertical="3dp"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginEnd="5dp"
+                            android:background="@drawable/btn_primary_deep_r30"
+                            android:gravity="center"
+                            android:onClick="@{(v)->model.getCode(v)}"
+                            android:text="@string/btn_send"
+                            android:textColor="@color/textPrimary"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:layout_marginTop="36dp"
+                        android:background="@drawable/btn_primary_deep_r30"
+                        android:gravity="center"
+                        android:text="@string/btn_login"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:gravity="top"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/ivAgree"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:onClick="@{()->model.agreeToggle()}"
+                            android:padding="4dp"
+                            android:src="@drawable/ic_checkbox" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:layout_marginEnd="20dp"
+                            android:layout_marginBottom="33dp"
+                            android:layout_weight="1"
+                            android:lineSpacingExtra="8dp"
+                            android:onClick="@{(v)->model.policy(v)}"
+                            android:text="Logging in is considered as agreeing to the 《User Service Agreement》 and  《Privacy Policy》."
+                            android:textColor="@color/textHint"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.lihang.ShadowLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</layout>

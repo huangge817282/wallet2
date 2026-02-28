@@ -1,0 +1,20 @@
+package com.project.purplewella.widget
+
+import android.app.Activity
+import android.view.Gravity
+import android.view.WindowManager
+import android.view.animation.Animation
+import android.view.animation.AnimationUtils
+import androidx.annotation.LayoutRes
+import androidx.databinding.ViewDataBinding
+import com.project.purplewella.R
+
+abstract class BasePopBottom<DataBinding : ViewDataBinding>(
+    activity: Activity,
+    @LayoutRes layoutId: Int,
+    width: Int = WindowManager.LayoutParams.MATCH_PARENT, height: Int = WindowManager.LayoutParams.WRAP_CONTENT
+) : BasePop<DataBinding>(activity, layoutId, width, height) {
+    override val enterAnim: Animation? = AnimationUtils.loadAnimation(activity, R.anim.bottom_in)
+    override val exitAnim: Animation? = AnimationUtils.loadAnimation(activity, R.anim.bottom_out)
+    override val gravity: Int = Gravity.BOTTOM
+}

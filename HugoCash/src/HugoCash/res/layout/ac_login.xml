@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.hugocash.ui.auth.vm.AuthVM" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/bg_login_corner" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="79.5dp"
+            android:src="@mipmap/bg_login_ic" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="233dp"
+            android:background="@drawable/bg_login_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="19dp">
+
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="13.5dp"
+                android:layout_marginTop="36dp"
+                android:background="@null"
+                android:drawableStart="@mipmap/ic_login_phone"
+                android:drawablePadding="15dp"
+                android:gravity="center_vertical"
+                android:hint="Please Enter Your Phone Number"
+                android:inputType="phone"
+                android:singleLine="true"
+                android:text="@={model.phone}"
+                android:textColor="@color/textContent"
+                android:textColorHint="@color/textLabel"
+                android:textSize="15sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginHorizontal="13.5dp"
+                android:layout_marginTop="4dp"
+                android:background="@color/color_divider" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="15.5dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:drawableStart="@mipmap/ic_login_pwd"
+                    android:drawablePadding="15dp"
+                    android:hint="Enter your code"
+                    android:text="@={model.code}"
+                    android:textColor="@color/textContent"
+                    android:textColorHint="@color/textLabel"
+                    android:textSize="13sp" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="21dp"
+                    android:background="@color/color_divider" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="1dp"
+                    android:gravity="center"
+                    android:onClick="@{(v)->model.getCode(v)}"
+                    android:paddingHorizontal="15.5dp"
+                    android:text="Send"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginHorizontal="13.5dp"
+                android:layout_marginTop="4dp"
+                android:background="@color/color_divider" />
+
+            <TextView
+                android:id="@+id/tvLogin"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_btn"
+                android:fontFamily="@font/source_hansans_bold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="LOGIN"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:layout_marginBottom="18dp"
+                android:gravity="top"
+                android:orientation="horizontal"
+                android:paddingStart="15dp"
+                android:paddingEnd="24dp">
+
+                <ImageView
+                    android:id="@+id/ivAgree"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:onClick="@{()->model.agreeToggle()}"
+                    android:padding="4dp"
+                    android:src="@drawable/ic_checkbox" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8.5dp"
+                    android:layout_marginTop="-8dp"
+                    android:layout_weight="1"
+                    android:lineSpacingExtra="8dp"
+                    android:onClick="@{(v)->model.policy(v)}"
+                    android:text="Logging in is considered as agreeing to the 'User Service Agreement' and 'Privacy Policy"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+
+</layout>

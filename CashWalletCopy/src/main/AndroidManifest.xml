@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <application
+        android:name="com.project.cashwallet.app.Application"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_logo"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App"
+        tools:replace="android:theme">
+        <activity android:name="com.project.cashwallet.ui.SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name="com.project.cashwallet.ui.home.activity.HomeActivity" />
+
+        <activity android:name="com.project.cashwallet.ui.auth.activity.AuthActivity" />
+        <activity android:name="com.project.cashwallet.ui.auth.activity.PolicyActivity" />
+        <activity android:name="com.project.cashwallet.ui.me.activity.FeedBackActivity" />
+        <activity android:name="com.project.cashwallet.ui.bill.ac.BillConfirmActivity" />
+        <activity android:name="com.project.cashwallet.ui.bill.ac.BillListActivity" />
+        <activity android:name=".ui.refund.RefundActivity" />
+        <activity android:name=".ui.refund.DelayRefundActivity" />
+        <activity
+            android:name=".ui.SelLangActivity"
+            android:theme="@style/Translucent" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="375" />
+        <!--        <meta-data-->
+        <!--            android:name="design_height_in_dp"-->
+        <!--            android:value="750" />-->
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.4" />
+
+
+    </application>
+</manifest>

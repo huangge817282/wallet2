@@ -1,0 +1,128 @@
+import java.text.SimpleDateFormat
+
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'kotlin-kapt'
+    id 'com.didi.drouter'
+}
+
+android {
+    compileSdkVersion parent.ext.compileSdkVersion
+    buildToolsVersion parent.ext.buildToolVersion
+
+    defaultConfig {
+        applicationId "com.project.cashwallet"
+        minSdkVersion parent.ext.minSdkVersion
+        targetSdkVersion parent.ext.targetSdkVersion
+        versionCode 104
+        versionName "1.0.4"
+        flavorDimensions "skin"
+        multiDexEnabled true
+
+//        resConfigs "en"
+//        resConfigs "hi-rIN"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField "String", "DOMAIN", '\"https://m.ydtest.xyz/\"'
+//        buildConfigField "String", "DOMAIN", '\"http://loan2.xjd123.top/\"'
+    }
+
+    signingConfigs {
+        config {
+            keyAlias 'CashCredit'
+            keyPassword 'cc20221017'
+            storeFile file('../CashWalletCopy/signature.jks')
+            storePassword 'cc20221017'
+        }
+    }
+
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.config
+        }
+    }
+
+    productFlavors{
+
+//        CashWallet{
+//            applicationId "com.project.cashwallet"
+//            buildConfigField "String", "DOMAIN", '\"https://m2.ydtest.xyz/\"'
+//        }
+//        EasyLoan{
+//            applicationId "com.project.easyloanindiaq3"
+//            buildConfigField "String", "DOMAIN", '\"https://m.petga.top/\"'
+//        }
+//        SmallCapital{
+//            applicationId "com.project.smallcapital"
+//            buildConfigField "String", "DOMAIN", '\"http://aam.dkfkng.top/\"'
+//        }
+//        GooMoney{
+//            applicationId "com.project.goomoney"
+//            buildConfigField "String", "DOMAIN", '\"https://m2.ydtest.xyz/\"'
+//        }
+        MoneyView{
+            applicationId "com.fdasf.hgfdh378colombia"
+            buildConfigField "String", "DOMAIN", '\"https://m.fkngn.top/\"'
+
+//            resConfigs "hi-rIN"
+        }
+
+        LoanQuickly{
+            applicationId "com.ddgfs.hgrjgdc"
+            buildConfigField "String", "DOMAIN", '\"https://m.adgsdglojdfdgfsiw234689.top\"'
+        }
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        dataBinding = true
+    }
+    namespace 'com.project.cashwallet'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    android.applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+
+            outputFileName = "${variant.productFlavors[0].name}-${variant.buildType.name}-v${defaultConfig.versionCode}-${new SimpleDateFormat("yyyyMMddHHmm").format(System.currentTimeMillis())}.apk"
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: [])
+
+    api project(":base")
+
+    implementation 'io.github.scwang90:refresh-layout-kernel:2.0.5'
+    implementation 'io.github.scwang90:refresh-header-classics:2.0.5'
+    implementation 'io.github.scwang90:refresh-footer-classics:2.0.5'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'com.github.CymChad:BaseRecyclerViewAdapterHelper:3.0.4'
+    implementation 'com.github.getActivity:XToast:8.5'
+    implementation 'com.github.lihangleo2:ShadowLayout:3.0.1'
+
+}

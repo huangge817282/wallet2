@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#27168A</color>
+    <color name="textPrimary">@color/colorPrimary</color>
+    <color name="textLabel">#242329</color>
+    <color name="textWarning">#FFD91E1E</color>
+    <color name="colorPrimaryDeep">@color/colorPrimary</color>
+    <color name="textTabSel">@color/colorPrimary</color>
+    <color name="textTab">#FF848E9C</color>
+    <color name="color_divider">#14000000</color>
+</resources>

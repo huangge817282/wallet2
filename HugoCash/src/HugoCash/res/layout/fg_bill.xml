@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.hugocash.ui.home.vm.HomeVM" />
+    </data>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/layContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_bill_fg"
+            android:orientation="vertical"
+            android:paddingHorizontal="15dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="311.5dp"
+                android:layout_marginTop="76.5dp"
+                android:background="@mipmap/bg_loaning_bill"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="127.5dp"
+                    android:fontFamily="@font/alibaba_puhuiti_bold"
+                    android:text="Days overdue"
+                    android:textColor="@color/textContent"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/tvOver"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:fontFamily="@font/alibaba_puhuiti_bold"
+                    android:includeFontPadding="false"
+                    android:text="@{model.currentOrder.overdue_day}"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="29sp" />
+
+                <LinearLayout
+                    android:layout_width="306dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/source_hansans_bold"
+                            android:text="Due date"
+                            android:textColor="#616161"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tvDate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:fontFamily="@font/alibaba_puhuiti_medium"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/textContent"
+                            android:textSize="14sp"
+                            tools:text="08-12-2022" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/source_hansans_bold"
+                            android:text="Repayment Amount"
+                            android:textColor="#616161"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tvRefund"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:fontFamily="@font/alibaba_puhuiti_medium"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/textContent"
+                            android:textSize="14sp"
+                            tools:text="7140.00" />
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="51dp"
+                android:layout_marginTop="19dp"
+                android:background="@drawable/bg_bill_mobile"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="17.5dp"
+                android:paddingEnd="16.5dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/source_hansans_medium"
+                    android:text="Mobile"
+                    android:textColor="@color/textContent"
+                    android:textSize="14sp" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/source_hansans_medium"
+                    android:text="@{model.userName}"
+                    android:textColor="#9F9F9F"
+                    android:textSize="14sp"
+                    tools:text="704****9413" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</layout>

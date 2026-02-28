@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.hugocash.ui.bill.vm.BillConfirmVM" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorPrimary"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                style="@style/TitleBack"
+                android:onClick="@{()->model.finish()}" />
+
+            <TextView
+                style="@style/TitleTxt"
+                android:layout_centerInParent="true"
+                android:text="Billing Confirmation" />
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_bill_item_block"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvAmountLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="40dp"
+                            android:textColor="@color/textContent"
+                            android:textSize="13sp"
+                            tools:text="Loan amount" />
+
+                        <TextView
+                            android:id="@+id/tvAmount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:background="@mipmap/bg_amount"
+                            android:fontFamily="@font/din_bold"
+                            android:gravity="center"
+                            android:textColor="@color/textPrimary"
+                            android:textSize="56sp"
+                            tools:text="7000.00" />
+
+
+                    </LinearLayout>
+
+                    <include
+                        android:id="@+id/itemAmount"
+                        layout="@layout/element_bill_detail" />
+
+                    <include
+                        android:id="@+id/itemBePaid"
+                        layout="@layout/element_bill_detail" />
+
+                    <include
+                        android:id="@+id/itemDay"
+                        layout="@layout/element_bill_detail" />
+
+                    <include
+                        android:id="@+id/itemDateRefund"
+                        layout="@layout/element_bill_detail" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/bg_bill_decorate_foot" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+</layout>

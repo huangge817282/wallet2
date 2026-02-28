@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:textColor="@color/textPrimary"
+            android:fontFamily="sans-serif-black"
+            android:textSize="@dimen/sp_26"
+            tools:text="$8100" />
+        <Space
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="@dimen/dp_5"/>
+        <TextView
+            android:id="@+id/label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:textColor="@color/textPrimary"
+            android:textSize="@dimen/sp_14"
+            tools:text="Loan Amount" />
+    </LinearLayout>
+</RelativeLayout>
+</layout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="#FFF8DA48"
+                android:startColor="#FFFFF2DB" />
+        </shape>
+    </item>
+
+        <item
+            android:height="290dp"
+            android:drawable="@mipmap/bg" />
+</layer-list>

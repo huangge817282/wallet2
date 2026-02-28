@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#0C1F79</color>
+    <color name="arrowColor">#FF27168A</color>
+    <color name="colorPrimaryLight">#FF8C75F9</color>
+    <color name="textPrimary">#2982DE</color>
+    <color name="textLabel">#0C1F79</color>
+    <color name="textContent">#242E42</color>
+    <color name="textWarning">#FFD91E1E</color>
+    <color name="colorPrimaryDeep">#2982DE</color>
+    <color name="textTabSel">@color/textPrimary</color>
+    <color name="textTab">#BBBBBB</color>
+    <color name="color_divider">#14000000</color>
+    <color name="color_bg_policy">#F7FAFF</color>
+    <color name="color_text_ad">#242E42</color>
+    <color name="color_ad_apply_title">#262628</color>
+    <color name="color_repanyment_expired_warn">#F52D56</color>
+    <color name="color_repayment_expired">#FFF2F1</color>
+    <color name="color_repayment_expired_label">#FA7268</color>
+    <color name="text_expired_name">#F4545E</color>
+    <color name="text_expired_value">#F52D56</color>
+    <color name="color_repayment_noexpired">#1A1CC4B6</color>
+    <color name="color_fbf7fd">#FBF7FD</color>
+    <color name="color_A3D9B0">#A3D9B0</color>
+    <color name="color_50B0B5">#50B0B5</color>
+    <color name="color_ffa030">#FFA030</color>
+    <color name="color_3cbbd6">#3CBBD6</color>
+    <color name="color_497ecc">#497ECC</color>
+    <color name="color_37e11b">#37E11B</color>
+    <color name="color_fdff9f">#FDFF9F</color>
+    <color name="color_0c1f79">#0C1F79</color>
+
+</resources>

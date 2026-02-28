@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.me.vm.FeedbackVM" />
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/layContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFBE9"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                style="@style/TitleBack"
+                android:onClick="@{()->model.finish()}" />
+
+            <TextView
+                style="@style/TitleTxt"
+                android:text="@string/label_comments" />
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.lihang.ShadowLayout
+                    style="@style/ShadowBlock"
+                    android:layout_marginTop="-30dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingVertical="21dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <View
+                                android:layout_width="3dp"
+                                android:layout_height="15dp"
+                                android:layout_marginStart="15dp"
+                                android:layout_marginEnd="7dp"
+                                android:background="@drawable/marker_title" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_comments"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="25dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/bg_input_block_comment"
+                            android:paddingHorizontal="17dp"
+                            android:paddingVertical="13dp">
+
+                            <EditText
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@null"
+                                android:gravity="top"
+                                android:hint="Please enter your suggestion"
+                                android:lineSpacingMultiplier="1.3"
+                                android:maxLength="200"
+                                android:minHeight="100dp"
+                                android:text="@={model.content}"
+                                android:textColor="@color/textContent"
+                                android:textColorHint="@color/textHint"
+                                android:textSize="13sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:textColor="@color/textLabel"
+                                android:textSize="15sp"
+                                tools:text="0 / 200" />
+                        </RelativeLayout>
+
+                    </LinearLayout>
+                </com.lihang.ShadowLayout>
+
+                <com.lihang.ShadowLayout
+                    style="@style/ShadowBlock"
+                    android:layout_marginTop="-54dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingVertical="21dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <View
+                                android:layout_width="3dp"
+                                android:layout_height="15dp"
+                                android:layout_marginStart="15dp"
+                                android:layout_marginEnd="7dp"
+                                android:background="@drawable/marker_title" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Upload photos"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/ivAdd"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:layout_marginStart="25dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@mipmap/bg_img_add" />
+                    </LinearLayout>
+                </com.lihang.ShadowLayout>
+
+                <com.lihang.ShadowLayout
+                    style="@style/ShadowBlock"
+                    android:layout_marginTop="-30dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingVertical="21dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <View
+                                android:layout_width="3dp"
+                                android:layout_height="15dp"
+                                android:layout_marginStart="15dp"
+                                android:layout_marginEnd="7dp"
+                                android:background="@drawable/marker_title" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_communication"
+                                android:textColor="@color/textPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <EditText
+                            android:layout_width="match_parent"
+                            android:layout_height="82dp"
+                            android:layout_marginHorizontal="25dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/bg_input_block_comment"
+                            android:gravity="top"
+                            android:hint="@string/tips_enter_your_contact_details"
+                            android:lineSpacingMultiplier="1.3"
+                            android:paddingHorizontal="17dp"
+                            android:paddingVertical="14dp"
+                            android:text="@={model.contactDetail}"
+                            android:textColor="@color/textContent"
+                            android:textColorHint="@color/textHint"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+                </com.lihang.ShadowLayout>
+
+                <!--                <TextView-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginHorizontal="14dp"-->
+                <!--                    android:layout_marginTop="-2dp"-->
+                <!--                    android:text="@string/label_feedback_tips"-->
+                <!--                    android:textColor="@color/textPrimary"-->
+                <!--                    android:textSize="12sp" />-->
+
+                <TextView
+                    android:id="@+id/tvConfirm"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginHorizontal="13dp"
+                    android:background="@drawable/btn_primary_deep_r25"
+                    android:gravity="center"
+                    android:text="@string/btn_copy"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"/>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

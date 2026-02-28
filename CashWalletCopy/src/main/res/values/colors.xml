@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimaryLight">#71B8C1</color>
+    <color name="colorPrimary">#72B9BC</color>
+    <color name="colorPrimaryDeep">#72B9C0</color>
+    <color name="colorBg">#FFFFFFFF</color>
+
+    <color name="textPrimary">#73B9C1</color>
+    <color name="textContent">#333333</color>
+    <color name="textHint">#8E8C97</color>
+    <color name="textLabel">#999999</color>
+    <color name="textTab">#ABAEAD</color>
+    <color name="textTabSel">#73B8BF</color>
+    <color name="textWarning">#E2695A</color>
+    <color name="color_divider">#DDDDDD</color>
+</resources>

@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.project.cashwallet.ui.home.vm.HomeVM" />
+
+        <import type="com.project.cashwallet.app.Application" />
+
+        <import type="com.project.cashwallet.R" />
+    </data>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_loan"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/layContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/layAppliable"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:paddingBottom="27.5dp"
+                        android:visibility="visible"
+                        tools:visibility="gone">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="28dp"
+                            android:layout_marginBottom="34dp"
+                            android:fontFamily="@font/bm_dohyeon"
+                            android:text="Cash Now"
+                            android:textColor="@color/textTitle"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            tools:layout_marginTop="61dp" />
+
+                        <LinearLayout
+                            android:id="@+id/layIntro"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clipChildren="false"
+                            android:clipToPadding="false"
+                            android:orientation="vertical"
+                            tools:visibility="gone">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="25dp"
+                                    android:gravity="center"
+                                    android:text="Available Credit Upto"
+                                    android:textColor="#FFF18D07"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvQuota"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="25dp"
+                                    android:fontFamily="@font/bm_dohyeon"
+                                    android:gravity="center_horizontal"
+                                    android:textColor="@color/textPrimary"
+                                    android:textSize="44sp"
+                                    android:textStyle="bold"
+                                    tools:text="₹ 50,000" />
+
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="40dp"
+                                    android:layout_marginHorizontal="24dp"
+                                    android:layout_marginTop="12dp"
+                                    android:gravity="center_horizontal"
+                                    android:text="Not the ultimate credit amount, upload more info, get a higher amount. "
+                                    android:textColor="@color/textLabel"
+                                    android:textSize="14sp" />
+
+                            </LinearLayout>
+
+                            <com.lihang.ShadowLayout
+                                style="@style/ShadowBlock"
+                                android:layout_marginTop="62dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:clipChildren="false"
+                                    android:clipToPadding="false"
+                                    android:gravity="center_horizontal"
+                                    android:orientation="vertical">
+
+                                    <ImageView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="-72dp"
+                                        android:src="@mipmap/ic_loan_decorate" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="10dp"
+                                        android:text="Interest 0.02% / Day\nTerm 91-180 Days"
+                                        android:textColor="@color/textPrimary"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+
+                                    <TextView
+                                        android:id="@+id/tvApply"
+                                        android:layout_width="284dp"
+                                        android:layout_height="50dp"
+                                        android:layout_marginTop="16dp"
+                                        android:layout_marginBottom="21dp"
+                                        android:background="@drawable/btn_primary_light"
+                                        android:gravity="center"
+                                        android:text="Apply Now"
+                                        android:textColor="@color/textPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                            </com.lihang.ShadowLayout>
+                        </LinearLayout>
+
+
+                        <RelativeLayout
+                            android:id="@+id/layApplying"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            tools:visibility="visible">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:clipChildren="false"
+                                android:clipToPadding="false"
+                                android:orientation="vertical">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center_horizontal"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="25dp"
+                                        android:gravity="center"
+                                        android:text="Available Credit Upto"
+                                        android:textColor="#FFF18D07"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvQuota2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="25dp"
+                                        android:fontFamily="@font/bm_dohyeon"
+                                        android:gravity="center_horizontal"
+                                        android:textColor="@color/textPrimary"
+                                        android:textSize="44sp"
+                                        android:textStyle="bold"
+                                        tools:text="₹ 50,000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginHorizontal="24dp"
+                                        android:layout_marginTop="12dp"
+                                        android:gravity="center_horizontal"
+                                        android:text="Go ahead and use your credit"
+                                        android:textColor="@color/textLabel"
+                                        android:textSize="14sp" />
+
+                                </LinearLayout>
+
+
+                                <com.lihang.ShadowLayout
+                                    style="@style/ShadowBlock"
+                                    android:layout_marginTop="78dp">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="140dp"
+                                        android:clipChildren="false"
+                                        android:clipToPadding="false"
+                                        android:gravity="center_horizontal"
+                                        android:orientation="vertical">
+
+                                        <ImageView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginTop="-72dp"
+                                            android:src="@mipmap/ic_loan_decorate" />
+
+                                        <TextView
+                                            android:id="@+id/tvViewDetails"
+                                            android:layout_width="284dp"
+                                            android:layout_height="50dp"
+                                            android:layout_marginTop="30dp"
+                                            android:layout_marginBottom="21dp"
+                                            android:background="@drawable/btn_primary_light"
+                                            android:gravity="center"
+                                            android:text="View Details"
+                                            android:textColor="@color/textPrimary"
+                                            android:textSize="18sp"
+                                            android:textStyle="bold" />
+                                    </LinearLayout>
+
+                                </com.lihang.ShadowLayout>
+                            </LinearLayout>
+
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layApplied"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        tools:visibility="visible">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="28dp"
+                            android:layout_marginBottom="34dp"
+                            android:fontFamily="@font/bm_dohyeon"
+                            android:text="Cash Now"
+                            android:textColor="@color/textTitle"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            tools:layout_marginTop="61dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clipChildren="false"
+                            android:clipToPadding="false"
+                            android:orientation="vertical">
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="25dp"
+                                    android:gravity="center"
+                                    android:text="Available Credit Upto"
+                                    android:textColor="#FFF18D07"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvRepayAmount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="25dp"
+                                    android:fontFamily="@font/bm_dohyeon"
+                                    android:gravity="center_horizontal"
+                                    android:textColor="@color/textPrimary"
+                                    android:textSize="44sp"
+                                    android:textStyle="bold"
+                                    tools:text="₹ 50,000" />
+
+
+                                <TextView
+                                    android:id="@+id/tvRepaymentTips"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="40dp"
+                                    android:layout_marginHorizontal="43dp"
+                                    android:layout_marginTop="12dp"
+                                    android:gravity="center_horizontal"
+                                    android:text="Failed to pass the review, please re-upload the materials"
+                                    android:textColor="@color/textWarning"
+                                    android:textSize="14sp" />
+
+                            </LinearLayout>
+
+                            <com.lihang.ShadowLayout
+                                style="@style/ShadowBlock"
+                                android:layout_marginTop="62dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="190dp"
+                                    android:clipChildren="false"
+                                    android:clipToPadding="false"
+                                    android:gravity="center_horizontal"
+                                    android:orientation="vertical">
+
+                                    <ImageView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="-72dp"
+                                        android:src="@mipmap/ic_loan_decorate" />
+
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="14dp"
+                                        android:text="@string/label_date_of_repayment"
+                                        android:textColor="@color/textPrimary"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvDateRepay"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="6dp"
+                                        android:text="08-10-2022"
+                                        android:textColor="@color/textWarning"
+                                        android:textSize="15sp"
+                                        android:textStyle="bold" />
+
+
+                                    <TextView
+                                        android:id="@+id/tvRepayment"
+                                        android:layout_width="284dp"
+                                        android:layout_height="50dp"
+                                        android:layout_marginTop="18dp"
+                                        android:background="@drawable/btn_repayment_failed"
+                                        android:gravity="center"
+                                        android:text="@string/btn_repayment"
+                                        android:textColor="@color/white"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                            </com.lihang.ShadowLayout>
+
+
+                            <com.lihang.ShadowLayout
+                                style="@style/ShadowBlock"
+                                android:layout_marginTop="-56dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:padding="11dp">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal">
+
+                                        <include
+                                            android:id="@+id/itemAmount"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+
+                                        <include
+                                            android:id="@+id/itemDateApply"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+
+                                        <include
+                                            android:id="@+id/itemDateRefund"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal">
+
+                                        <include
+                                            android:id="@+id/itemCommission"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+
+                                        <include
+                                            android:id="@+id/itemFee"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+
+                                        <include
+                                            android:id="@+id/itemInterests"
+                                            layout="@layout/element_bill"
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </com.lihang.ShadowLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <RelativeLayout
+                    android:id="@+id/layAds"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-17dp"
+                    android:layout_marginTop="-65dp"
+                    android:layout_marginEnd="-17dp"
+                    android:layout_marginBottom="40dp"
+                    tools:visibility="gone">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@mipmap/bg_ads"
+                        android:scaleType="fitXY" />
+
+                    <TextView
+                        android:layout_width="219dp"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="50dp"
+                        android:text="Quick loan.\nWith easy application process.\nGet the cash in a same day!  "
+                        android:textColor="@color/textPrimary"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</layout>

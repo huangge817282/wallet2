@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="textAmount">#96602E</color>
+    <color name="colorPrimary">#E1BD9B</color>
+    <color name="textPrimary">#DDB896</color>
+    <color name="textHint">#8D8D8D</color>
+    <color name="textLabel">#595959</color>
+    <color name="textLabelPrimary">#E2BE9D</color>
+    <color name="textLabelPrimary2">#D2AB88</color>
+    <color name="textContent">#888888</color>
+    <color name="textContent2">#050505</color>
+    <color name="textContent3">#4B4B4B</color>
+    <color name="textWarning">#FFD91E1E</color>
+    <color name="colorPrimaryDeep">@color/colorPrimary</color>
+    <color name="textTabSel">@color/colorPrimary</color>
+    <color name="textTab">#FF848E9C</color>
+    <color name="textStep">#E9B351</color>
+    <color name="bgBlock">#FDFCFA</color>
+    <color name="color_divider">#63979797</color>
+    <color name="colorBg">#FDFCFA</color>
+
+</resources>

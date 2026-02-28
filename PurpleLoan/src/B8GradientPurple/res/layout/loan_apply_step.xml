@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="@drawable/shape_ad_bg">
+
+            <ImageView
+                android:id="@+id/iv_pic"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_50"
+                android:padding="@dimen/dp_10"
+                android:src="@mipmap/ic_ad_apply_step_1" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_pic"
+                android:gravity="center"
+                android:text="@string/submit_info"
+                android:textColor="#686C71"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name_des"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name"
+                android:gravity="center"
+                android:text="@string/step_1"
+                android:textColor="#CCCCCC"
+                android:textSize="@dimen/sp_12" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/shape_ad_bg">
+
+            <ImageView
+                android:id="@+id/iv_pic2"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_50"
+                android:padding="@dimen/dp_10"
+                android:src="@mipmap/ic_ad_apply_step_2" />
+
+            <TextView
+                android:id="@+id/tv_name2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_pic2"
+                android:gravity="center"
+                android:text="@string/get_approved"
+                android:textColor="#686C71"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name_des2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name2"
+                android:gravity="center"
+                android:text="@string/step_2"
+                android:textColor="#CCCCCC"
+                android:textSize="@dimen/sp_12" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="@drawable/shape_ad_bg">
+
+            <ImageView
+                android:id="@+id/iv_pic3"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_50"
+                android:padding="@dimen/dp_10"
+                android:src="@mipmap/ic_ad_apply_step_3" />
+
+            <TextView
+                android:id="@+id/tv_name3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_pic3"
+                android:gravity="center"
+                android:text="@string/get_money"
+                android:textColor="#686C71"
+                android:textSize="@dimen/sp_12" />
+
+            <TextView
+                android:id="@+id/tv_name_des3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_name3"
+                android:gravity="center"
+                android:text="@string/step_3"
+                android:textColor="#CCCCCC"
+                android:textSize="@dimen/sp_12" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
